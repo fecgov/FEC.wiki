@@ -1,12 +1,10 @@
-April 28, 2016 Usability Test.
+# April 28, 2016 Usability Test.
 
-Listen: Dial in at 1-646-517-0017 x254162370#, or acano here watch: screenshare at <https://join.me/operations_18F> notes: <http://mur.al/bLxMBeX5>
+raw notes: <http://mur.al/bLxMBeX5>
 
-Interviewee breakdown: Journalist/Open Data Advocates: X Campaign Staff: X Lawyers: X Campaign Finance Service Providers: X Interested Citizens: X No Shows/Cancellations/Tech Difficulties: ____
+## Tasks:
 
-Where we're testing: Watch: join.me/ Listen: acano
-
-Tasks: AO 1 <https://gsa.invisionapp.com/share/9Q710V45R#/screens/152290006_AOs_Landing>
+AO 1 <https://gsa.invisionapp.com/share/9Q710V45R#/screens/152290006_AOs_Landing>
 
 Typeahead search on data site <https://beta.fec.gov/data/receipts/?max_date=04-13-2016>
 
@@ -16,7 +14,9 @@ Mega-menu interaction <https://fec-feature-proxy.18f.gov>
 
 Results of AO search <https://github.com/18F/fec-eregs/issues/70>
 
-Introduction Script: Hi, I'm **_**, and I'm working on the Federal Election Commission website redesign. We're asking people to try using the website and take a look at some of the designs we're working on today, to see if everything works as intended. This session should take about 25 - 30 minutes.
+## Introduction Script:
+
+Hi, I'm **_**, and I'm working on the Federal Election Commission website redesign. We're asking people to try using the website and take a look at some of the designs we're working on today, to see if everything works as intended. This session should take about 25 - 30 minutes.
 
 The first thing I want to make clear right away is that we're testing out the site, not you. You can't do anything wrong here. In fact, this is probably the one place today where you don't have to worry about making mistakes.
 
@@ -28,7 +28,9 @@ If you have any questions as we go along, just ask them. I may not be able to an
 
 Script: Give us a quick 1 minute your background. What do you know about the FEC? What does the FEC do?
 
-Task 1: Advisory Opinion pages
+### Task 1:
+
+Advisory Opinion pages
 
 Link 1: <https://gsa.invisionapp.com/share/9Q710V45R#/screens/152290006_AOs_Landing>
 
@@ -36,9 +38,13 @@ Are you familiar with Advisory Opinions? (If no, read this) An Advisory Opinion 
 
 Script: First, we'd like you to take a look at this page (share link). Could you look up all receipts to the group "Right to Rise." Could you filter those receipts to people with the last name of Smith? Now how about people named John Smith? Now how about "Jet PAC"
 
-Task 3: Content Test: Independent Expenditure I'd like you to read this page. You don't have to read it aloud. Let me know when you're done. <https://beta.fec.gov/registration-and-reporting/independent-expenditures/> Great, now remembering that we're testing the page and not you, I'd like you to fill out this link: <https://docs.google.com/document/d/1-0mc-kd-jCZnMM4ZEEu3vpxCN-QYn3JX6egJdkVO4c4/edit#heading=h.vk6cigldvzxn>
+### Task 3:
 
-Task 4: AO Task 2 Link 1: <https://gsa.invisionapp.com/share/9Q710V45R#/screens/152290010>
+Content Test: Independent Expenditure I'd like you to read this page. You don't have to read it aloud. Let me know when you're done. <https://beta.fec.gov/registration-and-reporting/independent-expenditures/> Great, now remembering that we're testing the page and not you, I'd like you to fill out this link: <https://docs.google.com/document/d/1-0mc-kd-jCZnMM4ZEEu3vpxCN-QYn3JX6egJdkVO4c4/edit#heading=h.vk6cigldvzxn>
+
+### Task 4:
+
+AO Task 2 Link 1: <https://gsa.invisionapp.com/share/9Q710V45R#/screens/152290010>
 
 Script: What is this page about? What is this Advisory Opinion about? Where can you go from here? [Go to link 2]
 
@@ -46,9 +52,13 @@ Link 2: <https://gsa.invisionapp.com/share/9Q710V45R#/screens/152290007> [Note: 
 
 Script: What is different now? What is this Advisory Opinion about?
 
-Task 3 : Mega-Menu Navigation Link: <https://fec-feature-proxy.18f.gov> Use the site to find independent expenditures data. Use the site to find fundraising data for candidates for House.
+### Task 3 :
 
-Wrap-up Script: Before we wrap up, do you have any questions or comments for our team?
+Mega-Menu Navigation Link: <https://fec-feature-proxy.18f.gov> Use the site to find independent expenditures data. Use the site to find fundraising data for candidates for House.
+
+## Wrap-up Script:
+
+Before we wrap up, do you have any questions or comments for our team?
 
 Content Tests = = = = = 4/21 Synthesis Task 1\. Typeahead Observed: Both users used additional filters (individual/committee) without prompting. Both users understood how to type into search box.
 

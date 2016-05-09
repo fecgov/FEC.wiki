@@ -15,9 +15,9 @@ Since we've started, we've undertaken a few generative research sprints to under
 
 ### Usability Testing
 
-week        | emailed | recruited | no-shows | test link(s)                                                          | data issues                                   | legal issues                          | content issues
-:---------- | :-----: | :-------- | :------- | :-------------------------------------------------------------------- | :-------------------------------------------- | :------------------------------------ | :----------------------------------------
-May 8-15    |    0    | 0         | 0        | tbd                                                                   | tbd                                           | tbd                                   | tbd
-May 1-7     |    0    | 0         | 0        | skipped due to 18F team functions                                     | n/a                                           | n/a                                   | n/a
-April 24-29 |         | 5         | 3        | [Legal](https://github.com/18F/fec-eregs/issues/70), [Data/Content]() | type-ahead, filtering, calendar: #1648, #1650 | Legal: AO canonical, AO search/search | Content: independent expenditures results
-April 17-23 |         |           |          |                                                                       |                                               |
+week        | emailed | recruited | no-shows | test link(s)                                                          | data issues                                                                           | legal issues                          | content issues
+:---------- | :-----: | :-------- | :------- | :-------------------------------------------------------------------- | :------------------------------------------------------------------------------------ | :------------------------------------ | :----------------------------------------
+May 8-15    |    0    | 0         | 0        | tbd                                                                   | tbd                                                                                   | tbd                                   | tbd
+May 1-7     |    0    | 0         | 0        | skipped due to 18F team functions                                     | n/a                                                                                   | n/a                                   | n/a
+April 24-29 |         | 5         | 3        | [Legal](https://github.com/18F/fec-eregs/issues/70), [Data/Content]() | type-ahead: openFEC#1652 filtering: openFEC#1653 calendar: openFEC#1648, openFEC#1650 | Legal: AO canonical, AO search/search | Content: independent expenditures results
+April 17-23 |         |           |          |                                                                       |                                                                                       |

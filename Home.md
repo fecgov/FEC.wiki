@@ -1,6 +1,6 @@
 # Welcome to the FEC Wiki
 
-Mostly this functions as a place we're trying out to keep our research at this point. In the future, it may be that we'll do more, or less, depending on how it's working for us.
+Mostly this functions as a place we're trying out to keep our research at this point. In the future, it may be that we'll do more, or less, depending on how it's working for us. See the issue #318.
 
 ## Research
 

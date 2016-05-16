@@ -6,10 +6,10 @@ This functions as a place we're trying out to keep . In the future, it may be th
 
 - [information architecture, navigation, header & utility]()
 - [candidate & committee pages]()
-- [advanced data tables]()
+- [advanced data tables](https://github.com/18F/FEC/blob/master/features/advanced_data_tables.md)
 
-  - [sidebar filters]()
-  - [sidebar search]()
+  - [sidebar filters](https://github.com/18F/FEC/blob/master/features/advanced_data_tables.md#sidebar_filters)
+  - [sidebar search](https://github.com/18F/FEC/blob/master/features/advanced_data_tables.md#sidebar_search)
 
 - [dashboard]()
 

@@ -23,6 +23,7 @@ We welcome you to explore, make suggestions, and contribute to our code.
 - [fec-style](https://github.com/18F/fec-style): shared styles and user interface components.
 - [fec-cms](https://github.com/18F/fec-cms): the content management system (CMS) for betaFEC.
 - [fec-eregs](https://github.com/18F/fec-eregs): the eRegulations viewer for betaFEC.
+- [fec-proxy](https://github.com/18F/fec-proxy): this is a lightweight app that coordinates the paths between the web app, eRegs viewer, and CMS.
 
 
 ## Get involved

@@ -1,43 +1,34 @@
 # Welcome to the FEC Wiki
 
-This functions as a place we're trying out to keep . In the future, it may be that we'll do more, or less, depending on how it's working for us. See the issue [318](https://github.com/18F/FEC/issues/318).
 
-## tests by site pages & features
+## Campaign finance for everyone
 
-- [information architecture, navigation, header & utility]()
-- [candidate & committee pages]()
-- [advanced data tables](https://github.com/18F/FEC/blob/master/features/advanced_data_tables.md)
+The Federal Election Commission (FEC) releases information to the public about money that’s raised and spent in federal elections — that’s elections for US president, Senate, and House of Representatives.
 
-  - [sidebar filters](https://github.com/18F/FEC/blob/master/features/advanced_data_tables.md#sidebar_filters)
-  - [sidebar search](https://github.com/18F/FEC/blob/master/features/advanced_data_tables.md#sidebar_search)
+Are you interested in seeing how much money a candidate raised? Or spent? How much debt they took on? Who contributed to their campaign? The FEC is the authoritative source for that information.
 
-- [dashboard]()
+betaFEC is a collaboration between [18F](http://18f.gsa.gov) and the [FEC](http://fec.gov/). It aims to make campaign finance information more accessible (and understandable) to all users.
 
-- [registration and reporting resources]()
 
-- [legal resources]()
+## FEC repositories
 
-  - [Advisory Opinions]()
-  - [Matters Under Review]()
+We welcome you to explore, make suggestions, and contribute to our code.
 
-## Research
 
-### Generative Research
+### All repositories
 
-Since we've started, we've undertaken a few generative research sprints to understand how the FEC's users might be interacting with the site and set direction for big pieces of site functionality. Organized by user type:
+- [FEC](https://github.com/18F/fec): a general discussion forum. We [compile feedback](https://github.com/18F/fec/issues) from betaFEC’s feedback widget here, and this is the best place to submit general feedback.
+- [openFEC](https://github.com/18F/openfec): betaFEC’s API
+- [openFEC-web-app](https://github.com/18f/openfec-web-app): the betaFEC web app for exploring campaign finance data
+- [fec-style](https://github.com/18F/fec-style): shared styles and user interface components
+- [fec-cms](https://github.com/18F/fec-cms): the content management system (CMS) for betaFEC
 
-- [initial research]()
-- [preliminary filer research]()
-- [legal resources user]()
-- [novice/casual user]()
 
-### Usability Testing
+## Get involved
 
-- [template usability test]()
-- [usability schedule]()
+We’re thrilled you want to get involved!
 
-| week | emailed | recruited | no-shows | test link(s) | data issues | legal issues | content issues |
-|:------------|:-------:|:----------|:---------|:---------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------|:------------------------------------------|
-| May 8-15 | 0 | 0 | 0 | tbd | tbd | tbd | tbd | | May 1-7 | 0 | 0 | 0 | skipped due to 18F team functions | n/a | n/a | n/a |
-| April 24-29 | | 5 | 3 | [Legal](https://github.com/18F/fec-eregs/issues/70), [Data/Content](https://github.com/18F/FEC/wiki/4-26-test) | type-ahead: [1652](https://github.com/18F/openFEC/issues/1652) filtering: [1653](https://github.com/18F/openFEC/issues/1653) calendar: [1648](https://github.com/18F/openFEC/issues/1648), [1650](https://github.com/18F/openFEC/issues/1650) | Legal: AO canonical, AO search/search | Content: independent expenditures results |
-| April 17-23 | | | | | | | |
+- Read our [contributing guidelines](https://github.com/18F/openfec/blob/master/CONTRIBUTING.md). Then, [file an issue](https://github.com/18F/fec/issues) or submit a pull request.
+- [Send us an email](mailto:betafeedback@fec.gov).
+- If you’re a developer, follow the installation instructions in the README.md page of each repository to run the apps on your computer.
+- Check out our StoriesonBoard [FEC story map](https://18f.storiesonboard.com/m/fec) to get a sense of the user needs we'll be addressing in the future.

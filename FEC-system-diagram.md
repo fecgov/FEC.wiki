@@ -8,5 +8,6 @@
 - [swagger-ui](https://github.com/18F/swagger-ui): forked repo that generates our interactive API documentation
 - [openFEC-web-app](https://github.com/18f/openfec-web-app): the web app for exploring campaign finance data
 - [fec-style](https://github.com/18F/fec-style): shared styles and user interface components, including this project's glossary and feedback tools
-- [fec-cms](https://github.com/18F/fec-cms): this project's content management system (CMS) 
+- [fec-cms](https://github.com/18F/fec-cms): this project's content management system (CMS)
+- [fec-eregs](https://github.com/18F/fec-eregs): the eRegulations viewer for betaFEC
 - [fec-proxy](https://github.com/18F/fec-proxy): this is a lightweight app that coordinates the paths between the web app and CMS

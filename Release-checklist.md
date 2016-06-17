@@ -12,6 +12,7 @@ _Hint: copy this template into a [new issue](https://github.com/18F/FEC/issues/n
 - [ ] 18F QA review on staging
 - [ ] FEC QA review on staging
 - [ ] File accessibility review request [here](https://github.com/18F/Accessibility_Reviews/issues/new)
+- [ ] Verify all issues and pull requests marked "before release" are resolved
 
 ## Deployment
 - [ ] Update fec-style and publish to npm as necessary

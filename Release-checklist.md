@@ -3,7 +3,6 @@ _Hint: copy this template into a [new issue](https://github.com/18F/FEC/issues/n
 ## Documentation
 - [ ] Write simplified release notes for FEC with instructions for review
 - [ ] Update documentation in any relevant repo
-- [ ] Generate changelog for API [instructions](https://github.com/18F/openFEC/blob/develop/README.md)
 
 ### Communciations
 - [ ] Are there communications around this release from 18F or FEC?

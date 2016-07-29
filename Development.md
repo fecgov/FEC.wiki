@@ -23,20 +23,41 @@ FEC_FEATURE_LEGAL=1 python manage.py runserver
 
 ### Enabling/disabling features on Cloud Foundry
 
-The feature flags are provided by the [credential service](http://cli.cloudfoundry.org/en-US/cf/update-user-provided-service.html). `cf` will prompt for the value.
+The feature flags are provided by the [credential service](http://cli.cloudfoundry.org/en-US/cf/update-user-provided-service.html). `cf` will update the service wholesale, so you must include all existing values. Anything not included will be removed.
+
+First copy the existing parameters so you don't blow them away.
 
 ```
-cf update-user-provided-service fec-creds-dev -p FEC_FEATURE_LEGAL
-
-FEC_FEATURE_LEGAL> 1
-Updating user provided service fec-creds-dev in org fec / space dev as aaron.borden@gsa.gov...
-OK
-TIP: Use 'cf restage' for any bound apps to ensure your env variable changes take effect
+cf env fec-creds-dev
+...
+"user-provided": [
+   {
+    "credentials": {
+     "FEC_FEATURE_LEGAL": "true",
+     "FEC_FEATURE_FOO": "true"
+    },
+    "label": "user-provided",
+    "name": "fec-creds-dev",
+    "syslog_drain_url": "",
+    "tags": [],
+    "volume_mounts": []
+   },
+...
 ```
 
-Then, you can `restage` the app or re-deploy without downtime via `cf zero-downtime-push app -f manifest.yml`.
+Find the credentials for the right service you're modifying, e.g. `fec-creds-dev`.
 
-To **disable** a feature, be sure it set it to the empty string or remove it from the credential service entirely. `"0"` will actually evaluate to `True`.
+```
+    "name": "fec-creds-dev",
+```
+
+Copy the JSON keys to file e.g `fec-creds-dev.json`, then add or update the key you want to change. To **disable** a feature, be sure it set it to the empty string or remove it from the credential service entirely. `"0"` will actually evaluate to `True`.
+
+```
+cf update-user-provided-service fec-creds-dev -p fec-creds-dev.json
+```
+
+You can `restage` the app or re-deploy without downtime via `cf zero-downtime-push app -f manifest.yml`.
 
 
 ### Disclaimer
@@ -47,3 +68,4 @@ Feature flags introduce complexity to your app because there is additional code 
 - Avoid checking the feature flag in multiple places, the fewer the better.
 - The code that runs under the feature flag should be as simple as possible e.g. adding a CSS class or hiding/showing a link to a new page or functionality
 - Remove and clean up the feature flag ASAP
+- Consider writing tests for both when the feature is enabled and when it is disabled.

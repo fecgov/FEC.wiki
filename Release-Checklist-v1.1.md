@@ -1,1 +1,33 @@
-_placeholder_
+# Staging Checklist
+## Predeploy Activities
+
+### Scope and Quality Assurance
+- [ ] All PRs for this release have been reviewed and merged. _Discuss whether this is the `Before Release` label_
+- [ ] All PRs for this release have been validated on dev.
+- [ ] 508 Accessibility review request has been filed [here](https://github.com/18F/Accessibility_Reviews/issues/new)
+- [ ] Update code coverage water level for each repo [here]()
+
+### Documentation
+- [ ] Write simplified release notes for FEC to review
+- [ ] Update repo documentation
+ - [ ] FEC
+ - [ ] fec-style
+ - [ ] fec-cms
+ - [ ] openFEC
+ - [ ] openFEC-web-app
+ - [ ] fec-eregs
+
+### Communication
+- [ ] Any communication that is needed from 18F FEC has been made
+
+## Deployment
+- Release branches
+ - [ ] fec-cms
+ - [ ] openFEC
+ - [ ] openFEC-web-app
+ - [ ] fec-eregs
+- [ ] Dependency Versions
+ - [ ] fec-style has been updated and published to npm
+ - [ ] eregs dependencies have been validated
+- [ ] Legal data has been synced to `stage`
+# Production Checklist

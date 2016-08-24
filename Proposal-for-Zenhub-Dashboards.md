@@ -36,7 +36,7 @@ Address Design need for consolidated view of things to work on
 	- `Usability issues` -- migrate to the Design dashboard
 	- `FEC Wishlist,	Prioritized, In Progress` -- migrate to FEC Repo
 - Repos
-	- `FEC`: HL theme (epic) tracker
+	- `FEC`: Becomes the high level theme (epic) tracker and portfolio tracker
 		- previous FEC wishlist/prioritized/in progress list is sanitized in conjunction with FEC.  Only when teams actually implement do those stories get moved to the child repos (and team dashboard).
 			- "Theme" related labels should be epics in FEC
 		- expose just how much of a backlog they need to better manage (and control feedback input)

@@ -37,12 +37,12 @@
 	- `FEC Wishlist,	Prioritized, In Progress` -- migrate to FEC Repo
 - Repos
 	- `FEC`: 
-        	- Becomes the high level theme (epic) tracker and portfolio tracker
-            	- Can be used to house issues FEC needs to vet, discuss, prioritize
+		- Becomes the high level theme (epic) tracker and portfolio tracker
+		- Can be used to house issues FEC needs to vet, discuss, prioritize
 			- previous FEC wishlist/prioritized/in progress list is sanitized in conjunction with FEC.  Only when teams actually implement do those stories get moved to the child repos (and team dashboard).
 			- "Theme" related labels should be epics in FEC
 			- expose just how much of a backlog they need to better manage (and control feedback input)
-        - In short, `FEC` becomes the roadmap/portfolio management repo and view
+	- In short, `FEC` becomes the roadmap/portfolio management repo and view
 - Dashboards
 	- Option 1:  Use Labels to flag which team is taking on a story
 		- Labels : Data, Legal, Design

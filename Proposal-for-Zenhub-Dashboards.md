@@ -19,7 +19,8 @@
 
 ## Goals
 Separate "roadmappy" "portfolio mgt" type needs from sprint dashboard type needs
-Provide visibility and insulation
+- Provide visibility and insulation
+Address Design need for consolidated view of things to work on
 
 ## Mid Term
 
@@ -30,15 +31,16 @@ Provide visibility and insulation
     - In Progress
     - Done
 - Other columns
-	- Icebox -- unsure why needed on top of backlog
-	- Waiting on Feedback -- migrate to label
-	- Usability issues -- migrate to the Design dashboard
-	- FEC Wishlist,	Prioritized, In Progress -- migrate to FEC Repo
+	- `Icebox` -- unsure why needed on top of backlog
+	- `Waiting on Feedback` -- migrate to label
+	- `Usability issues` -- migrate to the Design dashboard
+	- `FEC Wishlist,	Prioritized, In Progress` -- migrate to FEC Repo
 - Repos
-	- FEC: HL theme (epic) tracker
-		- previous FEC wishlist/prioritized/in progress list is sanitized in conjunction with FEC.  Only when teams actuall implement do those stories get moved to the child repos (and team dashboard).
+	- `FEC`: HL theme (epic) tracker
+		- previous FEC wishlist/prioritized/in progress list is sanitized in conjunction with FEC.  Only when teams actually implement do those stories get moved to the child repos (and team dashboard).
 			- "Theme" related labels should be epics in FEC
 		- expose just how much of a backlog they need to better manage (and control feedback input)
+		- In short, `FEC` becomes the roadmap/portfolio management repo and view
 - Dashboards
 	- Option 1:  Use Labels to flag which team is taking on a story
 		- Labels : Data, Legal, Design

@@ -62,3 +62,9 @@ Address Design need for consolidated view of things to work on
 	- Do not have label
 	- Aren't linked to Epics
 	- Any other must haves for an issue
+
+# Zenhub / Github Constraints and Tips
+- When merging repos to view on a Zenhub board, the pipelines must be the same across repos.  During the initial merge, if two repos have different pipelines, a request to map columns is done.
+- Labels are specific to repositories.  However, if the same label text/name is present in multiple repos; when Zenhub filters by label it will treat them as the same label.
+- You can filter by selecting multiple labels (treated as AND)
+- Epic is a label, so to view just epics in a repo, filter by that.

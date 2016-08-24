@@ -55,7 +55,7 @@ Address Design need for consolidated view of things to work on
 		- Similar to what Legal team is doing with fec-eregs
 		- Really only avoids label overload, but downfall of not having issues in the actual repo that is affected by it.
 			- Lose "auto-issue-close" functionality when related PR is merged.
-	- ** Recommended Option 1 **
+	- **Recommend Option 1**
 
 ## Long Term
 - Leverage GH search and issue API to audit for issues that:

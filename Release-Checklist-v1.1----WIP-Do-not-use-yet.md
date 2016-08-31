@@ -39,24 +39,43 @@
 
 # Production Checklist
 ## Versions / Tags to be Deployed / Picked up
-openFEC : <Enter version/tag/branch or N/A>
-openFEC-web-app : <Enter version/tag/branch or N/A>
-fec-cms : <Enter version/tag/branch or N/A>
-fec-style : <Enter version/tag/branch or N/A>
-fec-eregs : <Enter version/tag/branch or N/A>
+openFEC : *Enter version/tag/branch or N/A*
+
+openFEC-web-app : *Enter version/tag/branch or N/A*
+
+fec-cms : *Enter version/tag/branch or N/A*
+
+fec-style : *Enter version/tag/branch or N/A*
+
+fec-eregs : *Enter version/tag/branch or N/A*
 
 -- Should we have a single tag across assets to tie to what was deployed?
+## Communication
+ - [ ] If there is projected downtime, we have discussed the plan
+ - [ ] Communicate release FEC is about to start
+ - [ ] Communicate release has been completed to FEC
 
 ## Additional Scope and Quality Assurance
 - [ ] All PRs direct to the release branch (label: Before Release) have been merged
 - [ ] Those Fixes have been validated on staging
+- [ ] Sanity checks passed after deployment
 
 ## Deployment
 ### Order of Deployment
 #### Order of Migrations
-<Enter Order> 
+*Change order if necessary*
+- [ ] Data migrations
+- [ ] Content migrations
+- [ ] Legal data has been sync'd to prod
+ 
 #### Order of Deployment of Assets
-<Enter Order>
+*Change order if necessary*
+- [ ] fec-style
+- [ ] openFEC
+- [ ] fec-cms
+- [ ] openFEC-web-app
+- [ ] fec-eregs
+
 ### Feature Flags
 - [ ] Legal feature flags have been enabled
 

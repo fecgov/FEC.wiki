@@ -91,7 +91,6 @@ This section is more for posterity.
     - [ ] Run `git flow release finish [release name]`
     - [ ] Run `git push --follow-tags`
     - [ ] Confirm that the new `web` app is up and running successfully.
-    - [ ] Delete the `web-a` and `web-b` apps.
 - [ ] fec-eregs
 
 ## Post Deployment

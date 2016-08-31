@@ -22,6 +22,9 @@
 - [ ] Any communication that is needed from 18F FEC has been made
 
 ## Deployment
+- [ ] Discuss order of migrations, code deployments *as if* this was a production deployment
+    - [ ] Develop plan for any downtime
+
 ### Code
 - Release branches
  - [ ] fec-cms
@@ -55,33 +58,48 @@ fec-eregs : *Enter version/tag/branch or N/A*
  - [ ] Communicate release FEC is about to start
  - [ ] Communicate release has been completed to FEC
 
-## Additional Scope and Quality Assurance
+## Additional Scope and Quality Assurance Pre Deploy
 - [ ] FEC has signed off on deploying to prod
 - [ ] 18F PMs have signed off on deploying to prod
 - [ ] All PRs direct to the release branch (label: Before Release) have been merged
 - [ ] Those Fixes have been validated on staging
-- [ ] Sanity checks passed after deployment
 
 ## Deployment
 ### Order of Deployment
 #### Order of Migrations
 *Change order if necessary*
 - [ ] Data migrations
+    - [ ] Run update scripts in standalone app if necessary
+      - [ ] Allocate additional resources for the database to help with the processing before starting if need be.
 - [ ] Content migrations
 - [ ] Legal data has been sync'd to prod
- 
-#### Order of Deployment of Assets
-*Change order if necessary*
-- [ ] fec-style
-- [ ] openFEC
-- [ ] fec-cms
-- [ ] openFEC-web-app
-- [ ] fec-eregs
-
 ### Feature Flags
 - [ ] Legal feature flags have been enabled
+#### Order of Deployment of Assets
+*Change order if necessary*
+- [ ] Update fec-style and publish to npm as necessary
+- [ ] openFEC
+    - [ ] Make sure local copies of `master`, `develop`, and `release/[release name]` branches are up-to-date.
+    - [ ] Checkout the `release/[release name]` branch.
+    - [ ] Run `git flow release finish [release name]`
+    - [ ] Run `git push --follow-tags`
+- [ ] fec-cms
+    - [ ] Make sure local copies of `master`, `develop`, and `release/[release name]` branches are up-to-date.
+    - [ ] Checkout the `release/[release name]` branch.
+    - [ ] Run `git flow release finish [release name]`
+    - [ ] Run `git push --follow-tags`
+- [ ] openFEC-web-app
+    - [ ] Make sure local copies of `master`, `develop`, and `release/[release name]` branches are up-to-date.
+    - [ ] Checkout the `release/[release name]` branch.
+    - [ ] Run `git flow release finish [release name]`
+    - [ ] Run `git push --follow-tags`
+    - [ ] Confirm that the new `web` app is up and running successfully.
+    - [ ] Delete the `web-a` and `web-b` apps.
+- [ ] fec-eregs
 
 ## Post Deployment
-- [ ] `Release` merged back to `Develop`
-- [ ] GitHub issues have been closed
+- [ ] Test the site
+    - [ ] New features tested in prod
+    - [ ] Critical sanity tested in prod
+- [ ] GitHub issues and PRs have been closed
 - [ ] GitHub milestones have been marked as complete

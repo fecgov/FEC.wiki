@@ -56,6 +56,8 @@ fec-eregs : *Enter version/tag/branch or N/A*
  - [ ] Communicate release has been completed to FEC
 
 ## Additional Scope and Quality Assurance
+- [ ] FEC has signed off on deploying to prod
+- [ ] 18F PMs have signed off on deploying to prod
 - [ ] All PRs direct to the release branch (label: Before Release) have been merged
 - [ ] Those Fixes have been validated on staging
 - [ ] Sanity checks passed after deployment

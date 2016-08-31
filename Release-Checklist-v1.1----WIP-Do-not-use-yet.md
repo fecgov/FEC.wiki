@@ -5,8 +5,9 @@
 - [ ] All PRs for this release have been reviewed and merged.
 - [ ] All PRs for this release have been validated on dev.
 - [ ] 508 Accessibility review request has been filed [here](https://github.com/18F/Accessibility_Reviews/issues/new)
-- [ ] Update code coverage water level for each repo [here]()
+- [ ] Update code coverage water level for each repo [here](If we want to track our code coverage release-release)
 - [ ] Discussed any dependencies between data migration and code deployments (order, any outages, etc)
+    - [ ] Develop plan for any downtime
 
 ### Documentation
 - [ ] Write simplified release notes for FEC to review
@@ -22,8 +23,7 @@
 - [ ] Any communication that is needed from 18F FEC has been made
 
 ## Deployment
-- [ ] Discuss order of migrations, code deployments *as if* this was a production deployment
-    - [ ] Develop plan for any downtime
+- [ ] Run migrations, code deployments *as if* this was a production deployment
 
 ### Code
 - Release branches

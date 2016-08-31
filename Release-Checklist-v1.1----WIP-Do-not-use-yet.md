@@ -42,17 +42,14 @@
 
 # Production Checklist
 ## Versions / Tags to be Deployed / Picked up
-openFEC : *Enter version/tag/branch or N/A*
+This section is more for posterity.
 
-openFEC-web-app : *Enter version/tag/branch or N/A*
+1. openFEC : *Enter version/tag/branch or N/A*
+1. openFEC-web-app : *Enter version/tag/branch or N/A*
+1. fec-cms : *Enter version/tag/branch or N/A*
+1. fec-style : *Enter version/tag/branch or N/A*
+1. fec-eregs : *Enter version/tag/branch or N/A*
 
-fec-cms : *Enter version/tag/branch or N/A*
-
-fec-style : *Enter version/tag/branch or N/A*
-
-fec-eregs : *Enter version/tag/branch or N/A*
-
--- Should we have a single tag across assets to tie to what was deployed?
 ## Communication
  - [ ] If there is projected downtime, we have discussed the plan
  - [ ] Communicate release FEC is about to start

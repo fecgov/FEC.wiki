@@ -81,3 +81,5 @@ fec-eregs : *Enter version/tag/branch or N/A*
 
 ## Post Deployment
 - [ ] `Release` merged back to `Develop`
+- [ ] GitHub issues have been closed
+- [ ] GitHub milestones have been marked as complete

@@ -2,7 +2,7 @@
 ## Predeploy Activities
 
 ### Scope and Quality Assurance
-- [ ] All PRs for this release have been reviewed and merged.
+- [ ] All PRs for this release have been reviewed and merged ([open PRs for review](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+repo%3A18f%2Ffec-eregs+repo%3A18f%2Ffec-style+repo%3A18f%2FopenFEC+repo%3A18f%2FopenFEC-web-app+repo%3A18f%2Ffec-cms+label%3Aplz-review)).
 - [ ] All PRs for this release have been validated on dev.
 - [ ] 508 Accessibility review request has been filed [here](https://github.com/18F/Accessibility_Reviews/issues/new)
 - [ ] Update code coverage water level for each repo [here](If we want to track our code coverage release-release)

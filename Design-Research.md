@@ -1,38 +1,38 @@
 This functions as a place we're trying out to keep . In the future, it may be that we'll do more, or less, depending on how it's working for us. See the issue [318](https://github.com/18F/FEC/issues/318).
 
-## tests by site pages & features
+## Tests by site pages and features
 
-- [information architecture, navigation, header & utility]()
-- [candidate & committee pages]()
-- [advanced data tables](https://github.com/18F/FEC/blob/master/features/advanced_data_tables.md)
+- [Information architecture, navigation, header & utility](https://github.com/18F/FEC/blob/master/feature_sets/ia_primary_nav_menu.md)
+- Candidate & committee pages _(Placeholder: research and link to come)_
+- [Advanced data tables](https://github.com/18F/FEC/blob/master/features/advanced_data_tables.md)
 
-  - [sidebar filters](https://github.com/18F/FEC/blob/master/features/advanced_data_tables.md#sidebar_filters)
-  - [sidebar search](https://github.com/18F/FEC/blob/master/features/advanced_data_tables.md#sidebar_search)
+  - [Sidebar filters](https://github.com/18F/FEC/blob/master/features/advanced_data_tables.md#sidebar_filters)
+  - [Sidebar search](https://github.com/18F/FEC/blob/master/features/advanced_data_tables.md#sidebar_search)
 
-- [dashboard]()
+- Dashboard _(Placeholder: research and link to come)_
 
-- [registration and reporting resources]()
+- Registration and reporting resources _(Placeholder: research and link to come)_
 
-- [legal resources]()
+- Legal resources _(Placeholder: research and link to come)_
 
-  - [Advisory Opinions]()
-  - [Matters Under Review]()
+  - Advisory Opinions _(Placeholder: research and link to come)_
+  - Matters Under Review _(Placeholder: research and link to come)_
 
 ## Research
 
-### Generative Research
+### Generative research
 
 Since we've started, we've undertaken a few generative research sprints to understand how the FEC's users might be interacting with the site and set direction for big pieces of site functionality. Organized by user type:
 
-- [initial research]()
-- [preliminary filer research]()
-- [legal resources user]()
-- [novice/casual user]()
+- Initial research
+- Preliminary filer research
+- Legal resources user
+- Novice/casual user
 
 ### Usability Testing
 
-- [template usability test]()
-- [usability schedule]()
+- Template usability test
+- Usability schedule
 
 | week | emailed | recruited | no-shows | test link(s) | data issues | legal issues | content issues |
 |:------------|:-------:|:----------|:---------|:---------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------|:------------------------------------------|

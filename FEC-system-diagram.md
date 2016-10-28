@@ -1,5 +1,6 @@
 # FEC system diagram
-![FEC system diagram](https://cloud.githubusercontent.com/assets/16668007/15953492/0e868d72-2e91-11e6-84d7-4298ae0101a2.png)
+
+![fec system diagram updated](https://cloud.githubusercontent.com/assets/1696495/19823192/347d4f12-9d1c-11e6-9fdd-d4b521423974.png)
 
 Notes:
 

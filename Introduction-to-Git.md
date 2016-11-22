@@ -35,27 +35,39 @@ The two major benefits listed in the overview of Git above also happen to be the
 
 Committing code in Git, however, only marks that set of changes locally.  A developer must then *push* their code to a remote repository for it to actually pick up the changes and become available to others.  Until the developer explicitly issues a `push` command, all changes are tracked locally only.
 
-*Main difference: commits are pushed to the server immediately in SVN; commits stay local in Git and must be pushed separately.*
+**Key difference: commits are pushed to the server immediately in SVN; commits stay local in Git and must be pushed separately.**
 
 Git also has this notion of an `index` or `staging area`, which is the state of the file system prior to committing any code.  This allows a developer to keep track of what's changing and see differences between the current state of the code as it exists in Git and what has changed as they work.  It also allows the developer to easily pick and choose what they want to keep and commit as they work versus what they would like to discard or continue working on.
 
 SVN keeps track of what has been modified, but it doesn't provide as much flexibility as Git does (more details about what Git allows one to do can be found in the resources) and again, changes that are committed go immediately into the main repository.  This typically means a developer will not commit anything until they are completely done with a feature, but by that point the state of the code will have changed and it becomes a lot harder to integrate their changes with the others.
 
-*Main difference: SVN provides a limited amount of tooling and support while working with code; Git provides additional hooks and features to help manage code while it's being actively worked on.*
+**Key difference: SVN provides a limited amount of tooling and support while working with code; Git provides additional hooks and features to help manage code while it's being actively worked on.**
 
 This leads us to the other main difference: branching.  As mentioned before, Git makes branching simple and easy, and does not require a copy of the entire code base to be made in order to create a branch.  SVN does exactly this (at least up until very recent versions), which makes it very difficult to manage one's code locally.  Furthermore, merging branches becomes extremely cumbersome due to every change between a source and destination branch having to be accounted for; there is no common origin or parent in this sense, which means the focus isn't on just what work was done in a given branch.
 
 Historically speaking, most teams eschewed branching in SVN all together because of the cumbersome nature of working with them and instead developed workflows to manage building new features and fixing bugs as best as possible.  Git has transformed how these activities can be done and has enabled teams to craft more efficient development workflows that result in greater outputs of work and less time spent resolving conflicts and dealing with regressions introduced from accidental commits.  To be fair, these things absolutely still happen with Git, but they're much more manageable than with SVN.
 
-*Main difference: Branching is hard and expensive in SVN and generally never taken advantage of; branching in Git is quick, easy, and very effective.*
+**Key difference: Branching is hard and expensive in SVN and generally never taken advantage of; branching in Git is quick, easy, and very effective.**
 
 ## Additional resources
 
-TBA
+The [Git Homepage](https://www.git-scm.com/) contains a wealth of information and is a great place to start.  It provides online copies of Git's documentation as well as links to numerous other resources and reference material.  Some of the most useful links are below:
+
+* [Git/SVN Comparison](https://git.wiki.kernel.org/index.php/GitSvnComparison): A much more detailed comparison between Git and SVN.
+* [Git - SVN Crash Course](https://git-scm.com/course/svn.html): A very helpful resource in learning the commands of Git and how they compare to SVN's commands.
+* [Pro Git 2nd Edition](https://www.git-scm.com/book/en/v2): This entire book is free online (print copies are available as well)
+* [Git Cheatsheet](http://ndpsoftware.com/git-cheatsheet.html): This helps visualize what is happening as a developer works with Git and makes changes to their source code.
+* [git-svn](https://www.git-scm.com/docs/git-svn): A tool for working with SVN repositories in Git; this can help with migrating repositories over.
 
 ## Git Flow
 
-TBA
+The folks at 18F who have worked on the beta FEC project have used an additional tool called [Git Flow]() to help manage their work with Git.  Git Flow is nothing more than a collection of wrappers around various Git commands that helps developers on a team manage their work in a consistent manner.  These command wrappers help guide folks in following a specific style of work known as a `branching model` in Git parlance.
+
+More information on Git Flow can be found here:
+
+* [Git Flow](https://github.com/nvie/gitflow): The Git Flow extension for Git (including installation instructions)
+* [A Successful Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model/): The full details behind Git Flow's implementation.
+* [Git Flow Cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/): A helpful visualization of what is taking place with which commands.
 
 ## Helpful tips
 

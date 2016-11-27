@@ -7,4 +7,4 @@ The website is mainly comprised of three apps, each responsible for a section of
 [[images/betaFEC-app-overview.png]]
 
 # Front-End Overview
-The **fec-style** repo is maintained as a NPM package and is intended to host shared styles and functionality across the apps. In addition, each app may contain their own unique stylesheets and JavaScript files.
+The **[fec-style](https://www.github.com/18F/fec-style)** repo is maintained as a NPM package and is intended to host shared styles and functionality across the apps. In addition, each app may contain their own unique stylesheets and JavaScript files.

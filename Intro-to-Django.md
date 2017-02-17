@@ -42,10 +42,10 @@ The model controls the data. This is how you describe your database layout in Py
 Example:
 ```
 class PressReleasePage(ContentPage):
-      date = models.DateField(default=datetime.date.today)
-      formatted_title = models.CharField(max_length=255, null=True, blank=True, default='')
-      category = models.CharField(max_length=255)
-      read_next = models.ForeignKey('PressReleasePage', blank=True, null=True)
+    date = models.DateField(default=datetime.date.today)
+    formatted_title = models.CharField(max_length=255, null=True, blank=True, default='')
+    category = models.CharField(max_length=255)
+    read_next = models.ForeignKey('PressReleasePage', blank=True, null=True)
 ```
 
 ### Views

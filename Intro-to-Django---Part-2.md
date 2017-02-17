@@ -27,15 +27,16 @@ With Django installed, let's a start a new project:
 ```
 django-admin startproject fec .
 ```
-The startproject command creates a `/fec` folder that contains starting project files.
+The startproject command creates a `./fec/` folder that contains starting project files.
 
 _Note: Project names have to be a character only string, no dashes or underscores allowed._
 
 ## Create An App
 ```
+cd fec/
 python manage.py startapp blog
 ```
-This creates a `/blog` folder containing app specific files.
+This creates a `./blog/` folder containing app specific files.
 
 ## Init Database
 For this example project, we can just use a flat sqlite database for simplicity. To initialize the database:
@@ -45,7 +46,7 @@ python manage.py migrate
 This will create a db.sqlite3 where our data will be stored.
 
 ## Setup First App
-In `/fec/settings.py`, add the blog to the list of installed apps:
+In `./fec/settings.py`, add the blog to the list of installed apps:
 ```
 INSTALLED_APPS = [
     'blog.apps.BlogConfig',
@@ -59,7 +60,7 @@ INSTALLED_APPS = [
 ```
 
 ## Setup Model
-For our blog app example, let's define a model in `/blog/models.py`:
+For our blog app example, let's define a model in `./fec/blog/models.py`:
 ```
 from django.db import models
 from django.contrib import admin
@@ -119,7 +120,7 @@ And login at `http://127.0.0.1:8000/admin/`
 Now we can add some blog entries into the database directly through the Django admin site.
 
 ## Writing Our First View
-Once we have some blog entries in the database, let's write a view so we can see our blog entries. In `/blog/views.py`:
+Once we have some blog entries in the database, let's write a view so we can see our blog entries. In `./fec/blog/views.py`:
 ```
 from django.shortcuts import render
 
@@ -199,7 +200,7 @@ def entry(request, slug):
 
     return render(request, 'entry.html', context)
 ```
-And in `/fec/urls.py` add a line in `urlpatterns`:
+And in `./fec/urls.py` add a line in `urlpatterns`:
 ```
     url(r'^(?P<slug>[\w-]+)$', views.entry),
 ```

@@ -1,7 +1,7 @@
-## What is Django?
+# What is Django?
 Django is a web framework built in Python. It debuted in 2003 to help build a newspaper web app, and has since been the base for many high scaling and performant web sites, apps, and APIs since then. Currently at version 1.10.
 
-## Core Framework
+# Core Framework
 Django is a MVC (Model View Controller) web framework that has many built in components.
 
 Highlights include:
@@ -16,7 +16,7 @@ Highlights include:
 - Built in admin system
 - A robust and healthy ecosystem of many reusable apps, including Wagtail CMS!
 
-## Basic Prerequisites
+# Basic Prerequisites
 - Python 3.4.x
 - Virtualenv
 - Pip
@@ -34,7 +34,7 @@ _Make sure it returns Python 3.4 or higher._
 pip install django
 ```
 
-## MVC Overview
+# MVC Overview
 While Django is considered a MVC app, it can more accurately be described as a "MTV" framework: Model Template View.
 
 ### Models
@@ -59,7 +59,7 @@ def get_digests(year=False):
     return digests
 ```
 
-### Templates
+## Templates
 Templates are used to generate the HTML dynamically. The Django templating language is the default, but other template engines can be configured as well.
 Example:
 ```

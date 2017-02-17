@@ -60,16 +60,16 @@ from django.contrib import admin
 from datetime import datetime
 
 class BlogEntry(models.Model):
-      title = models.CharField(max_length=200, blank=False)
-      entry = models.TextField(blank=False)
-      slug = models.SlugField(blank=False)
-      published_date = models.DateTimeField('date published', default=datetime.now)
+    title = models.CharField(max_length=200, blank=False)
+    entry = models.TextField(blank=False)
+    slug = models.SlugField(blank=False)
+    published_date = models.DateTimeField('date published', default=datetime.now)
 
-      class Meta:
-          verbose_name_plural = "Blog Entries"
+    class Meta:
+        verbose_name_plural = "Blog Entries"
 
 class BlogEntryAdmin(admin.ModelAdmin):
-      list_display = ('title', 'published_date')
+    list_display = ('title', 'published_date')
 
 admin.site.register(BlogEntry, BlogEntryAdmin)
 

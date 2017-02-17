@@ -183,3 +183,23 @@ urlpatterns = [
 ```
 The first line in `urlpatterns` is a regex pattern that will match the root URL to the blog index view. So going to `127.0.0.1:8000` will result in seeing our blog index page!
 
+## Set another View and URL
+Let's add a view to see individual blog entries. In `/blog/views.py`, add:
+```
+def entry(request, slug):
+    entry = BlogEntry.objects.get(slug=slug)
+
+    context = {'entry': entry}
+
+    return render(request, 'entry.html', context)
+```
+And in `/fec/urls.py` add a line in `urlpatterns`:
+```
+    url(r'^(?P<slug>[\w-]+)$', views.entry),
+```
+That pattern will catch a string of characters and pass it as `slug` to the entry view.  
+Then we can modify `/blog/templates/index.html` with this line:
+```
+<h2><a href="/{{ entry.slug }}">{{ entry.title }}</a></h2>
+```
+And now we can link out to individual blog entry pages. With that, we now have a very basic working blog powered by Django! To continue on expanding your project, you can read up on the Django documentation: https://docs.djangoproject.com/en/1.10/

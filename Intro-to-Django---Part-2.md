@@ -1,5 +1,5 @@
 # Learning by Doing
-In order to get familiar with the fundamentals of Django, let's create a practice Django application from scratch. Create a new folder in your project directory:
+In order to get familiar with the fundamentals of Django, let's practice making a Django project from scratch. To start, let's create a new folder in your project directory:
 ```
 mkdir fec-example
 cd fec-example
@@ -11,25 +11,25 @@ Once your virtual environment is activated, check your Python version to make su
 python -V
 ```
 
-## Install Django:
+## Install Django
 ```
 pip install django
 ```
 
 ## Start a New Project
-Now that Django installed, now we can begin to start a project.
+With Django installed, let's a start a new project:
 ```
 django-admin startproject fec .
 ```
-_Note: project names cannot contain dashes or underscores so it has to be a character only string._
+The startproject command creates a `/fec` folder that contains starting project files.
 
-The startproject command created a `/fec/` folder that contains starting project files.
+_Note: Project names have to be a character only string, no dashes or underscores allowed._
 
-## Create First App
+## Create An App
 ```
 python manage.py startapp blog
 ```
-This creates a `/blog` folder, which creates app specific files for a blog application.
+This creates a `/blog` folder containing app specific files.
 
 ## Init Database
 For this example project, we can just use a flat sqlite database for simplicity. To initialize the database:
@@ -65,10 +65,11 @@ class BlogEntry(models.Model):
       class Meta:
           verbose_name_plural = "Blog Entries"
 ```
-A basic title, entry, and published date for a blog entry. Also an additional setting for a pluralization of "BlogEntry" for the admin site.
+A basic title, entry, and published date for a blog entry.  
+We are also setting a verbose pluralization of "BlogEntry" for the admin site so it doesn't show up as default "BlogEntrys."
 
 ## Make Migrations
-Every time we add, change, or delete anything in the `models.py` file, we need to make a migration file to instruct changes to the database.
+Every time we add, change, or delete fields in the `models.py` file, we need to make a migration file in order to instruct changes to the database.
 ```
 python manage.py makemigrations
 ```

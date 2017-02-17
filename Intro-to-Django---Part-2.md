@@ -6,6 +6,12 @@ cd fec-example
 ```
 **Activate your virtual environment.**
 
+There are multiple ways to accomplish this, so please feel free to use whatever works for you.  If you're unsure, here is one example that you can follow to create one and then activate it:
+```
+pyvenv .venv
+. .venv/bin/activate
+```
+
 Once your virtual environment is activated, check your Python version to make sure it is 3.4+:
 ```
 python -V

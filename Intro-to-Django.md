@@ -37,7 +37,7 @@ pip install django
 # MVC Overview
 While Django is considered a MVC app, it can more accurately be described as a "MTV" framework: Model Template View.
 
-### Models
+## Models
 The model controls the data. This is how you describe your database layout in Python.
 Example:
 ```
@@ -48,7 +48,7 @@ class PressReleasePage(ContentPage):
     read_next = models.ForeignKey('PressReleasePage', blank=True, null=True)
 ```
 
-### Views
+## Views
 The view is the interface to view and modify the data. Generally the view retrieves data according to parameters, may modify the data in some way (or not), and then loads a template and renders the data.
 Example:
 ```

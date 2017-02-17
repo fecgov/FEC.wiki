@@ -29,6 +29,12 @@ _Make sure it returns Python 3.4 or higher._
 
 **Set up your virtual environment, and activate it.**
 
+There are multiple ways to accomplish this, so please feel free to use whatever works for you.  If you're unsure, here is one example that you can follow to create one and then activate it:
+```
+pyvenv .venv
+. .venv/bin/activate
+```
+
 **Pip install Django:**
 ```
 pip install django

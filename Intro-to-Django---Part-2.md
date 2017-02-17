@@ -113,3 +113,75 @@ from blog.models import BlogEntry
 admin.site.register(BlogEntry)
 ```
 Now we can add some blog entries into the database directly through the Django admin site.
+
+## Writing Our First View
+Once we have some blog entries in the database, let's write a view so we can see our blog entries. In `/blog/views.py`:
+```
+from django.shortcuts import render
+
+from blog.models import BlogEntry
+
+
+def index(request):
+    entries = BlogEntry.objects.order_by('-published_date')[:5]
+    context = {'entries': entries}
+
+    return render(request, 'index.html', context)
+```
+This view will grab the latest 5 blog entries from the database using a Django queryset (https://docs.djangoproject.com/en/1.10/ref/models/querysets/), and render it through `index.html`.
+
+## Writing Templates
+Now to actually see the view in action, let's make templates.  
+In `/blog/templates/base.html`:
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FEC Sample Blog - {% block title %}{% endblock title %}</title>
+</head>
+<body>
+
+  <h1>FEC Sample Blog</h1>
+
+  <div class="main">
+    {% block content %}{% endblock content %}
+  </div>
+
+</body>
+</html>
+```
+This is a base template file in which other templates can inherit from.  
+We can then extend from this template, with `/blog/templates/index.html`:
+```
+{% extends "base.html" %}
+
+{% block title %}Blog Entries{% endblock title %}
+
+{% block content %}
+
+  {% for entry in entries %}
+    <article class="entry">
+      <h2>{{ entry.title }}</h2>
+      <div class="date">{{ entry.published_date }}</div>
+      <p>{{ entry.entry }}</p>
+    </article>
+  {% endfor %}
+
+{% endblock content %}
+```
+
+## Set URLs
+Now to finally see our blog index page, we have to hook up a url pattern to the view:
+```
+from django.conf.urls import url
+from django.contrib import admin
+
+from blog import views
+
+urlpatterns = [
+    url(r'^$', views.index, name='index'),
+    url(r'^admin/', admin.site.urls),
+]
+```
+The first line in `urlpatterns` is a regex pattern that will match the root URL to the blog index view. So going to 127.0.0.1:8000 will result in seeing our blog index page!
+

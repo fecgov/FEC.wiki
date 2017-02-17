@@ -53,20 +53,28 @@ INSTALLED_APPS = [
 ```
 
 ## Setup Model
-For our blog app example, let's define a very simple model in `/blog/models.py`:
+For our blog app example, let's define a model in `/blog/models.py`:
 ```
 from django.db import models
+from django.contrib import admin
+from datetime import datetime
 
 class BlogEntry(models.Model):
-      title = models.CharField(max_length=200)
-      entry = models.TextField()
-      published_date = models.DateTimeField('date published')
+      title = models.CharField(max_length=200, blank=False)
+      entry = models.TextField(blank=False)
+      slug = models.SlugField(blank=False)
+      published_date = models.DateTimeField('date published', default=datetime.now)
 
       class Meta:
           verbose_name_plural = "Blog Entries"
+
+class BlogEntryAdmin(admin.ModelAdmin):
+      list_display = ('title', 'published_date')
+
+admin.site.register(BlogEntry, BlogEntryAdmin)
+
 ```
-A basic title, entry, and published date for a blog entry.  
-We are also setting a verbose pluralization of "BlogEntry" for the admin site so it doesn't show up as default "BlogEntrys."
+Setting a required title, entry, slug, and date. At the same time we are setting fields for the Django admin site, including a verbose pluralization of "BlogEntry" so it doesn't show up as default "BlogEntrys."
 
 ## Make Migrations
 Every time we add, change, or delete fields in the `models.py` file, we need to make a migration file in order to instruct changes to the database.
@@ -101,17 +109,7 @@ Then run the development server:
 ```
 python manage.py runserver
 ```
-And login at `http://127.0.0.1:8000/admin/`
-
-Currently we only see Groups and Users administration, but we want to modify blog entries from the database.  
-To do this, we add this to `/blog/admin.py`:
-```
-from django.contrib import admin
-
-from blog.models import BlogEntry
-
-admin.site.register(BlogEntry)
-```
+And login at `http://127.0.0.1:8000/admin/`  
 Now we can add some blog entries into the database directly through the Django admin site.
 
 ## Writing Our First View
@@ -183,5 +181,5 @@ urlpatterns = [
     url(r'^admin/', admin.site.urls),
 ]
 ```
-The first line in `urlpatterns` is a regex pattern that will match the root URL to the blog index view. So going to 127.0.0.1:8000 will result in seeing our blog index page!
+The first line in `urlpatterns` is a regex pattern that will match the root URL to the blog index view. So going to `127.0.0.1:8000` will result in seeing our blog index page!
 

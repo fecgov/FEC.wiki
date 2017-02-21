@@ -33,7 +33,6 @@ _Note: Project names have to be a character only string, no dashes or underscore
 
 ## Create An App
 ```
-cd fec/
 python manage.py startapp blog
 ```
 This creates a `./blog/` folder containing app specific files.

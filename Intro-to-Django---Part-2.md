@@ -199,6 +199,23 @@ def entry(request, slug):
 
     return render(request, 'entry.html', context)
 ```
+Make our template `entry.html`:
+```
+{% extends "base.html" %}
+
+{% block title %}{{ entry.title }}{% endblock title %}
+
+{% block content %}
+
+  <article class="entry">
+    <h2>{{ entry.title }}</h2>
+    <div class="date">{{ entry.published_date }}</div>
+    <p>{{ entry.entry }}</p>
+  </article>
+
+{% endblock content %}
+```
+
 And in `./fec/urls.py` add a line in `urlpatterns`:
 ```
     url(r'^(?P<slug>[\w-]+)$', views.entry),

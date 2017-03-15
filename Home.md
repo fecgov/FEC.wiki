@@ -25,6 +25,7 @@ We welcome you to explore, make suggestions, and contribute to our code.
 - [fec-eregs](https://github.com/18F/fec-eregs): the eRegulations viewer for betaFEC.
 - [fec-proxy](https://github.com/18F/fec-proxy): this is a lightweight app that coordinates the paths between the web app, eRegs viewer, and CMS.
 - [fec-shipper](https://github.com/18F/fec-shipper): loading data into the API.
+- [fec-infrastructure](https://github.com/18F/fec-infrastructure): terraform configurations for the campaign finance database
 
 
 ## Get involved

@@ -22,7 +22,6 @@ _Hint: copy this template into a [new issue](https://github.com/18F/FEC/issues/n
 - [ ] Run `git flow release finish [release name]`
 - [ ] Run `git push --follow-tags`
 - [ ] Confirm that the new `web` app is up and running successfully.
-- [ ] Delete the `web-a` and `web-b` apps.
 - [ ] Test the site.
 
 ## After release

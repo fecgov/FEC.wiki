@@ -7,6 +7,6 @@ Checklist:
 1. Review Gemnasium for all repositories and open a ticket for all "red" alerts.
 2. Review production logs for account creations, ensure these were approved in [a ticket](https://github.com/18F/fec-accounts).
 3. Review production logs for account permission elevations, ensure these were approved in [a ticket](https://github.com/18F/fec-accounts).
-4. Review alerts on production logs for successful and unsuccessful account logon events, account management events, object access, policy change, privilege functions, process tracking, system events, all administrator activity, authentication checks, authorization checks, data deletions, data access, data changes, and permission changes.
+4. Review actionable security events on production logs for successful and unsuccessful account logon events, account management events, object access, policy change, privilege functions, process tracking, system events, all administrator activity, authentication checks, authorization checks, data deletions, data access, data changes, and permission changes.
 5. Note any findings in the Security Event Review issue.
 6. Close the Security Event Review issue.

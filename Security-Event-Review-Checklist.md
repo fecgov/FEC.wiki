@@ -15,3 +15,8 @@ Checklist:
 
 ----
 ## Example searches and checks
+- FEC-CMS https://gemnasium.com/github.com/18F/fec-cms
+- FEC-EREGS https://gemnasium.com/github.com/18F/fec-eregs
+- FEC-PATTERN-LIB https://gemnasium.com/github.com/18F/fec-pattern-library
+- FEC-SHIPPER https://gemnasium.com/github.com/18F/fec-shipper
+- FEC-STYLE https://gemnasium.com/github.com/18F/fec-style

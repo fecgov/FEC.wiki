@@ -11,3 +11,7 @@ Checklist:
 5. Deactivate any accounts for people who have left the team.
 6. Note any findings in the Security Event Review issue.
 7. Close the Security Event Review issue.
+
+
+----
+## Example searches and checks

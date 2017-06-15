@@ -27,6 +27,8 @@ Checklist:
 If you haven't done so yet, you can also sign up for a free open-source account with Gemasium and make a specialized dashboard and get security alerts mailed to you.
 
 ## Search logs
+Compare account creation to [account approvals](https://github.com/18F/fec-accounts/issues?utf8=%E2%9C%93&q=is%3Aissue%20)
+
 Look for account creations and other security events
 In Kabana do searches like: 
 

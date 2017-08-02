@@ -42,3 +42,11 @@ https://logs.fr.cloud.gov/app/kibana#/dashboard/App-Overview?_g=(refreshInterval
 Check or via [dashboard](https://dashboard.fr.cloud.gov/#/org/682385ac-2b1e-44d1-a0d3-7c79a4dd7fcd) scroll to the users section. Users need to be out of all spaces before you can use the dashboard tool to remove them as org users.
 
 Note that deployer accounts have long, random strings for their names.
+
+## offbording
+When you are offboarding somone who has left the team, check if they have the following accounts and remove them:
+- [ ] GitHub groups
+- [ ] Wagtail
+- [ ] cloud.gov
+- [ ] RDS log in
+- [ ] Amazon

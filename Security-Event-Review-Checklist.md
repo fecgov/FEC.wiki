@@ -51,3 +51,4 @@ When you are offboarding somone who has left the team, check if they have the fo
 - [ ] RDS log in
 - [ ] Amazon
 - [ ] New Relic
+- [ ] Move user to fecgov Slack #Alumni channel

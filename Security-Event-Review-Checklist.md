@@ -43,7 +43,7 @@ Check or via [dashboard](https://dashboard.fr.cloud.gov/#/org/682385ac-2b1e-44d1
 
 Note that deployer accounts have long, random strings for their names.
 
-## offbording
+## offboarding
 When you are offboarding somone who has left the team, check if they have the following accounts and remove them:
 - [ ] GitHub groups
 - [ ] Wagtail

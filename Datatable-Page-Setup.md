@@ -1,5 +1,3 @@
-(This is documentation moved over from https://github.com/18F/openFEC-web-app/wiki/Datatable-Page-Setup)
-
 ### Components of a Datatable page
 In example code, replace `foo` with the appropriate variable for the datatable.
 
@@ -100,4 +98,3 @@ Make sure changes to javascript and scss are compiled:
 Run ```npm run watch``` once, to watch for changes to .js and .scss.
 -Or-
 Run ```npm run build``` after saving to compile the .js and .scss manually. 
- 

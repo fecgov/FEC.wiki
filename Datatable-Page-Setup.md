@@ -3,31 +3,34 @@
 ### Components of a Datatable page
 In example code, replace `foo` with the appropriate variable for the datatable.
 
-#### Set up a route in `/openfecwebapp/routes.py`
+#### Set up a route in `/fec/data/urls.py`
 ```
-@app.route('/foo/')
-def foo():
-    return render_template(
-        'datatable.html',
-        parent='data',
-        result_type='foo',
-        slug='foo',
-        title='foo',
-        columns=constants.table_columns['foo']
-    )
+url(r'^data/foo/$', views_datatables.foo),
 ```
 
-#### Set up columns for Datatable in `/openfecwebapp/constants.py`
+#### Set up a view in `/fec/data/views_datatables.py`
+```
+def foo(request):
+    return render(request, 'datatable.jinja', {
+        'parent': 'data',
+        'result_type': 'foo',
+        'slug': 'foo',
+        'title': 'foo',
+        'columns': constants.table_columns['foo']
+    })
+```
+
+#### Set up columns for Datatable in `/fec/data/constants.py`
 Find the `OrderedDict` called `table_columns`, and add the appropriate column names:
 ```
     ('foo', ['Column One', 'Column Two', 'Column Three', 'Column Four']),
 ```
 
 #### Set up filters template
-Create a page in `/openfecwebapp/templates/partials/` called `foo-filter.html`. This template specifies the filters for the datatable. Other filter templates that end with `-filter.html` can be looked at for examples of how to use certain filters.
+Create a page in `/fec/data/templates/partials/` called `foo-filter.jinja`. This template specifies the filters for the datatable. Other filter templates that end with `-filter.html` can be looked at for examples of how to use certain filters.
 
 ### Create a details panel template
-Create a new Handlebars template in `/static/templates/[name of table].hbs`. These templates use a custom Handlebars helper to cut down on extra markup that goes like:
+Create a new Handlebars template in `/static/js/templates/[name of table].hbs`. These templates use a custom Handlebars helper to cut down on extra markup that goes like:
 
 ```
 {{#panelRow "Label"}}
@@ -46,7 +49,7 @@ var $ = require('jquery');
 
 var tables = require('../modules/tables');
 var columns = require('../modules/columns');
-var someDetailsTemplate = require('../../templates/example-template.hbs');
+var someDetailsTemplate = require('../templates/example-template.hbs');
 
 $(document).ready(function() {
   var $table = $('#results');

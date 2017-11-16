@@ -12,6 +12,7 @@ Checklist:
 7. Note any findings in the Security Event Review issue.
 8. Close the Security Event Review issue.
 
+[See all Security Event Review issues](https://github.com/18F/openFEC/issues?utf8=%E2%9C%93&q=is%3Aissue%20log%20review)
 
 ----
 # Example searches and checks

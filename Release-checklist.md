@@ -21,7 +21,7 @@ _Hint: copy this template into a [new issue](https://github.com/18F/FEC/issues/n
 - [ ] Checkout the `release/[release name]` branch.
 - [ ] Run `git flow release finish [release name]`
 - [ ] Run `git push --follow-tags`
-- [ ] Confirm that the new `web` app is up and running successfully.
+- [ ] Confirm that the new `api` and/or `cms` app is up and running successfully.
 - [ ] Test the site.
 
 ## After release

@@ -14,7 +14,6 @@ _Hint: copy this template into a [new issue](https://github.com/18F/FEC/issues/n
 - [ ] Verify all issues and pull requests marked "before release" are resolved
 
 ## Deployment
-- [ ] Update fec-style and publish to npm as necessary
 - [ ] Run update scripts in standalone app if necessary
   - [ ] Allocate additional resources for the database to help with the processing before starting if need be.
 - [ ] Make sure local copies of `master`, `develop`, and `release/[release name]` branches are up-to-date.

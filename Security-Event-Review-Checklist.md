@@ -20,7 +20,6 @@ Checklist:
 - FEC-CMS https://gemnasium.com/github.com/18F/fec-cms
 - FEC-EREGS https://gemnasium.com/github.com/18F/fec-eregs
 - FEC-PATTERN-LIB https://gemnasium.com/github.com/18F/fec-pattern-library
-- FEC-STYLE https://gemnasium.com/github.com/18F/fec-style
 - OPENFEC https://gemnasium.com/github.com/18F/openFEC
 
 If you haven't done so yet, you can also sign up for a free open-source account with Gemasium and make a specialized dashboard and get security alerts mailed to you.

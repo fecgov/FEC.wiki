@@ -43,7 +43,7 @@ Check or via [dashboard](https://dashboard.fr.cloud.gov/#/org/682385ac-2b1e-44d1
 Note that deployer accounts have long, random strings for their names.
 
 ## offboarding
-When you are offboarding somone who has left the team, first let them know. Be sure to thank them for their contributions and offer to reactivate access if they need it in the future. Create an issue in the fec-accounts repo to track their offboarding. On the ticket, check off if they have the following accounts and remove them:
+When you are offboarding someone who has left the team, first let them know. Be sure to thank them for their contributions and offer to reactivate access if they need it in the future. Create an issue in the fec-accounts repo to track their offboarding. On the ticket, check off if they have the following accounts and remove them:
 - [ ] GitHub groups
 - [ ] Wagtail
 - [ ] cloud.gov

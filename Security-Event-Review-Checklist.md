@@ -4,23 +4,23 @@ The development team will have a rotation of log duty. Scheduling people for the
 
 Checklist:
 1. Create a github issue to track this Security Event Review.
-2. Review [Gemnasium](https://github.com/18F/FEC/wiki/Security-Event-Review-Checklist#gemasium) for all repositories and open a ticket for all "red" alerts.
-3. Review [production logs](https://github.com/18F/FEC/wiki/Security-Event-Review-Checklist#search-logs) for account creations, ensure these were approved in [a ticket](https://github.com/18F/fec-accounts), and verify that the number of service keys in cloud.gov is unchanged.
-4. Review [production logs](https://github.com/18F/FEC/wiki/Security-Event-Review-Checklist#search-logs) for account permission elevations, ensure these were approved in [a ticket](https://github.com/18F/fec-accounts)
+2. Review [Gemnasium](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#gemasium) for all repositories and open a ticket for all "red" alerts.
+3. Review [production logs](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#search-logs) for account creations, ensure these were approved in [a ticket](https://github.com/18F/fec-accounts), and verify that the number of service keys in cloud.gov is unchanged.
+4. Review [production logs](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#search-logs) for account permission elevations, ensure these were approved in [a ticket](https://github.com/18F/fec-accounts)
 5. Review actionable security events on production logs for successful and unsuccessful account logon events, account management events, object access, policy change, privilege functions, process tracking, system events, all administrator activity, authentication checks, authorization checks, data deletions, data access, data changes, and permission changes.
 6. Deactivate any accounts for people who have left the team.
 7. Note any findings in the Security Event Review issue.
 8. Close the Security Event Review issue.
 
-[See all Security Event Review issues here](https://github.com/18F/openFEC/issues?utf8=%E2%9C%93&q=is%3Aissue%20log%20review)
+[See all Security Event Review issues here](https://github.com/fecgov/openFEC/issues?utf8=%E2%9C%93&q=is%3Aissue%20log%20review)
 
 ----
 # Example searches and checks
 ## Gemasium
-- FEC-CMS https://gemnasium.com/github.com/18F/fec-cms
-- FEC-EREGS https://gemnasium.com/github.com/18F/fec-eregs
-- FEC-PATTERN-LIB https://gemnasium.com/github.com/18F/fec-pattern-library
-- OPENFEC https://gemnasium.com/github.com/18F/openFEC
+- FEC-CMS https://gemnasium.com/github.com/fecgov/fec-cms
+- FEC-EREGS https://gemnasium.com/github.com/fecgov/fec-eregs
+- FEC-PATTERN-LIB https://gemnasium.com/github.com/fecgov/fec-pattern-library
+- OPENFEC https://gemnasium.com/github.com/fecgov/openFEC
 
 If you haven't done so yet, you can also sign up for a free open-source account with Gemasium and make a specialized dashboard and get security alerts mailed to you.
 
@@ -42,7 +42,7 @@ Check or via [dashboard](https://dashboard.fr.cloud.gov/#/org/682385ac-2b1e-44d1
 
 Note that deployer accounts have long, random strings for their names.
 
-## offboarding
+## Offboarding
 When you are offboarding someone who has left the team, first let them know. Be sure to thank them for their contributions and offer to reactivate access if they need it in the future. Create an issue in the fec-accounts repo to track their offboarding. On the ticket, use the checklist below to track if they have the following accounts, and remove them:
 - [ ] GitHub groups
 - [ ] Wagtail

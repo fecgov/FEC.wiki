@@ -4,7 +4,7 @@ The development team will have a rotation of log duty. Scheduling people for the
 
 Checklist:
 1. Create a github issue to track this Security Event Review.
-2. Review [Gemnasium](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#gemasium) for all repositories and open a ticket for all "red" alerts.
+2. Review [Gemnasium & Snyk](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#vulnerabilities) for all repositories and open a ticket for all "red" alerts.
 3. Review [production logs](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#search-logs) for account creations, ensure these were approved in [a ticket](https://github.com/18F/fec-accounts), and verify that the number of service keys in cloud.gov is unchanged.
 4. Review [production logs](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#search-logs) for account permission elevations, ensure these were approved in [a ticket](https://github.com/18F/fec-accounts)
 5. Review actionable security events on production logs for successful and unsuccessful account logon events, account management events, object access, policy change, privilege functions, process tracking, system events, all administrator activity, authentication checks, authorization checks, data deletions, data access, data changes, and permission changes.
@@ -16,7 +16,10 @@ Checklist:
 
 ----
 # Example searches and checks
-## Gemasium
+## Vulnerabilities
+SNYK: https://snyk.io/org/fecgov/projects
+
+GEMNASIUM: double-check until May 15
 - FEC-CMS https://gemnasium.com/github.com/fecgov/fec-cms
 - FEC-EREGS https://gemnasium.com/github.com/fecgov/fec-eregs
 - FEC-PATTERN-LIB https://gemnasium.com/github.com/fecgov/fec-pattern-library

@@ -4,7 +4,7 @@ The development team will have a rotation of log duty. Scheduling people for the
 
 Checklist:
 1. Create a github issue to track this Security Event Review.
-2. Review [Gemnasium & Snyk](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#vulnerabilities) for all repositories and open a ticket for all "red" alerts.
+2. Review [Snyk](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#vulnerabilities) for all repositories and open a ticket for all alerts.
 3. Review [production logs](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#search-logs) for account creations, ensure these were approved in [a ticket](https://github.com/18F/fec-accounts), and verify that the number of service keys in cloud.gov is unchanged.
 4. Review [production logs](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#search-logs) for account permission elevations, ensure these were approved in [a ticket](https://github.com/18F/fec-accounts)
 5. Review actionable security events on production logs for successful and unsuccessful account logon events, account management events, object access, policy change, privilege functions, process tracking, system events, all administrator activity, authentication checks, authorization checks, data deletions, data access, data changes, and permission changes.
@@ -23,13 +23,7 @@ SNYK: https://snyk.io/org/fecgov/projects
 - FEC-PATTERN-LIB https://snyk.io/test/github/fecgov/fec-pattern-library
 - OPENFEC https://snyk.io/test/github/fecgov/openFEC
 
-GEMNASIUM: double-check until May 15
-- FEC-CMS https://gemnasium.com/github.com/fecgov/fec-cms
-- FEC-EREGS https://gemnasium.com/github.com/fecgov/fec-eregs
-- FEC-PATTERN-LIB https://gemnasium.com/github.com/fecgov/fec-pattern-library
-- OPENFEC https://gemnasium.com/github.com/fecgov/openFEC
-
-If you haven't done so yet, you can also sign up for a free open-source account with Gemasium and make a specialized dashboard and get security alerts mailed to you.
+If you haven't done so yet, you can also sign up for a free open-source account with Snyk and make a specialized dashboard and get security alerts mailed to you.
 
 ## Search logs
 Compare account creation to [account approvals](https://github.com/18F/fec-accounts/issues?utf8=%E2%9C%93&q=is%3Aissue%20)

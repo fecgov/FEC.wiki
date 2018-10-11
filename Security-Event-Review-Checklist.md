@@ -4,7 +4,11 @@ The development team will have a rotation of log duty. Scheduling people for the
 
 Checklist:
 1. Create a github issue to track this Security Event Review.
-2. Review [Snyk](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#vulnerabilities) for all repositories and open a ticket for all alerts.
+2. Review [Snyk](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#vulnerabilities) for all repositories and:
+* Open a ticket for all alerts, including a due date (30 days for high, 60 days for medium, and 90 days for low). 
+Example title: `[Med] Snyk: Open Redirect (due 10/8/18)`
+* Make sure open alerts are tagged with a release that ends before the due date. 
+* Notify PM's in #product-management channel in Slack if open alerts are getting close to their deadline
 3. Review [production logs](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#search-logs) for account creations, ensure these were approved in [a ticket](https://github.com/18F/fec-accounts), and verify that the number of service keys in cloud.gov is unchanged.
 4. Review [production logs](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#search-logs) for account permission elevations, ensure these were approved in [a ticket](https://github.com/18F/fec-accounts)
 5. Review actionable security events on production logs for successful and unsuccessful account logon events, account management events, object access, policy change, privilege functions, process tracking, system events, all administrator activity, authentication checks, authorization checks, data deletions, data access, data changes, and permission changes.

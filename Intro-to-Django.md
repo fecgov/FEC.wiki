@@ -1,5 +1,5 @@
 # What is Django?
-Django is a web framework built in Python. It debuted in 2003 to help build a newspaper web app, and has since been the base for many high scaling and performant web sites, apps, and APIs since then. Currently at version 1.10.
+Django is a web framework built in Python. It debuted in 2003 to help build a newspaper web app, and has since been the base for many high scaling and performant web sites, apps, and APIs since then. New version information can be found on the [Django website](https://www.djangoproject.com/weblog/2015/jun/25/roadmap/).
 
 # Core Framework
 Django is a MVC (Model View Controller) web framework that has many built in components.

@@ -1,4 +1,4 @@
-Security events will be reviewed every Wednesday. Logs are available via https://logs.fr.cloud.gov. Make github issues for each problem identified. For any incidents that happen regarding accounts, notify the FEC CISO, Wenchun Jiang, and follow the [18F incident response handbook](https://handbook.18f.gov/security-incidents/).
+Security events will be reviewed every Wednesday. Make github issues for each problem identified. For any incidents that happen regarding accounts, notify the FEC CISO, Wenchun Jiang, and follow the [18F incident response handbook](https://handbook.18f.gov/security-incidents/).
 
 The development team will have a rotation of log duty. Scheduling people for their rotation will be managed by the system owner during sprint planning. 
 

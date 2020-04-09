@@ -26,6 +26,7 @@ SNYK DASHBOARD: https://snyk.io/org/fecgov/projects
 - OPENFEC [package.json](https://snyk.io/org/fecgov/project/d0baf872-87d8-4d68-80a5-cb52a6d0f57b), [requirements.txt](https://snyk.io/org/fecgov/project/a95ea997-b012-4b3b-a026-2fdbe6ac0398), and [flyway](https://snyk.io/org/fecgov/project/e6c155e9-f0ac-4a49-98fa-83c24f5b74b3)
 - FEC-EREGS [package.json](https://snyk.io/org/fecgov/project/7640204d-4317-435a-8409-8450d50c68c4) and [requirements.txt](https://snyk.io/org/fecgov/project/5e01de94-91bc-43d8-90b1-8843384b4b26)
 - FEC-PATTERN-LIBRARY [package.json](https://snyk.io/org/fecgov/project/0e33b068-0c21-4956-8f86-a63eec4b306e)
+
 Note: We're going to wait until sprint 12.3 to add the regulations-site, parser, and core repos
 
 If you haven't done so yet, you can also sign up for a free open-source account with Snyk and make a specialized dashboard and get security alerts mailed to you.

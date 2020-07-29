@@ -6,7 +6,7 @@ Checklist:
 1. If reviewing during week 2 of a sprint, create github issues for next sprint and tag them with the proper milestone. 
 2. Review [Snyk](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#vulnerabilities) for all repositories and:
 * Open a ticket for all alerts, including a due date (30 days for high, 60 days for medium, and 90 days for low). 
-Example title: `[Med] Snyk: Open Redirect (due 10/8/18)`
+Example title: `[Snyk: Med] Open Redirect (Due 10/8/18)`
 * Make sure open alerts are tagged with a release that ends before the due date. 
 * Notify PM's in #product-management channel in Slack if open alerts are getting close to their deadline
 3. Review [production logs](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#search-logs) for account creations, ensure these were approved in [a ticket](https://github.com/18F/fec-accounts), and verify that the number of service keys in cloud.gov is unchanged.

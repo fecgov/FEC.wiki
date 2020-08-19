@@ -37,7 +37,7 @@ Compare account creation to [account approvals](https://github.com/18F/fec-accou
 Look for account creations and other security events
 In Kibana do searches like: 
 
-[CMS accounts created or edited in the past 14 days](https://logs.fr.cloud.gov/goto/760a5d52962380a4c0ad3ed39c2bffc2)
+[CMS accounts created or edited in the past 14 days](https://logs.fr.cloud.gov/app/kibana#/dashboard/App-Overview?_g=(refreshInterval:(pause:!t,value:0),time:(from:now-2w,mode:relative,to:now))&_a=(description:'',filters:!(),fullScreenMode:!f,options:(darkTheme:!f),panels:!((embeddableConfig:(vis:(legendOpen:!t)),gridData:(h:5,i:'1',w:36,x:0,y:0),id:App-links,panelIndex:'1',type:visualization,version:'6.8.1'),(gridData:(h:10,i:'2',w:36,x:0,y:5),id:'App-logs-by-source-type-(top-10)',panelIndex:'2',type:visualization,version:'6.8.1'),(embeddableConfig:(vis:(params:(sort:(columnIndex:!n,direction:!n)))),gridData:(h:15,i:'3',w:12,x:36,y:0),id:App-names,panelIndex:'3',type:visualization,version:'6.8.1'),(embeddableConfig:(columns:!('@cf.org','@cf.space','@cf.app','@source.job','@source.component','@source.type','@level','@message'),sort:!('@timestamp',desc)),gridData:(h:25,i:'4',w:48,x:0,y:15),id:app-all-overview,panelIndex:'4',type:search,version:'6.8.1')),query:(language:lucene,query:'%22User+change%22'),timeRestore:!f,title:'App+-+Overview',viewMode:view))
 
 ## check cloud.gov users
 Check or via [dashboard](https://dashboard.fr.cloud.gov/#/org/682385ac-2b1e-44d1-a0d3-7c79a4dd7fcd) scroll to the users section. Users need to be out of all spaces before you can use the dashboard tool to remove them as org users.

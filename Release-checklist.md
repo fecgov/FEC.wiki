@@ -5,15 +5,18 @@ _Hint: copy this template into a [new issue](https://github.com/18F/FEC/issues/n
 - [ ] Update documentation in any relevant repo
 
 ### Communciations
-- [ ] Are there communications around this release from 18F or FEC?
+- [ ] Are there communications around this release from FEC?
 
 ## Reviews
-- [ ] 18F QA review on staging
-- [ ] FEC QA review on staging
+- [ ] review on staging
 - [ ] File accessibility review request [here](https://github.com/18F/Accessibility_Reviews/issues/new)(if needed)
 - [ ] Verify all issues and pull requests marked "before release" are resolved
 
 ## Deployment
+- [ ] Rebuild the release candidate
+- [ ] Tail logs
+- [ ] Check CPU usage
+- [ ] Do a quick check of `stage` to make sure it looks good
 - [ ] Run update scripts in standalone app if necessary
   - [ ] Allocate additional resources for the database to help with the processing before starting if need be.
 - [ ] Make sure local copies of `master`, `develop`, and `release/[release name]` branches are up-to-date.

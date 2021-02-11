@@ -32,12 +32,12 @@ Note: We've got an issue open to discuss adding the regulations-site, parser, an
 If you haven't done so yet, you can also sign up for a free open-source account with Snyk and make a specialized dashboard and get security alerts mailed to you.
 
 ## Search logs
-Compare account creation to [account approvals](https://github.com/18F/fec-accounts/issues?utf8=%E2%9C%93&q=is%3Aissue%20)
+Compare account creation to [account approvals](https://github.com/fecgov/fec-accounts/issues?utf8=%E2%9C%93&q=is%3Aissue%20)
 
 Look for account creations and other security events
 In Kibana do searches like: 
 
-[CMS accounts created or edited in the past 14 days](https://logs.fr.cloud.gov/app/dashboards#/view/App-Overview?_g=(filters%3A!()%2CrefreshInterval%3A(pause%3A!t%2Cvalue%3A0)%2Ctime%3A(from%3Anow-2w%2Cto%3Anow)))
+[CMS accounts created or edited in the past 14 days](https://logs.fr.cloud.gov/goto/1c4561e761da49f27edfb2510d65540a)
 
 ## check cloud.gov users
 Check or via [dashboard](https://dashboard.fr.cloud.gov/#/org/682385ac-2b1e-44d1-a0d3-7c79a4dd7fcd) scroll to the users section. Users need to be out of all spaces before you can use the dashboard tool to remove them as org users.

@@ -37,7 +37,7 @@ Compare account creation to [account approvals](https://github.com/18F/fec-accou
 Look for account creations and other security events
 In Kibana do searches like: 
 
-[CMS accounts created or edited in the past 14 days](https://logs.fr.cloud.gov/goto/777e169803d660d64b808dd78e75aeda)
+[CMS accounts created or edited in the past 14 days](https://logs.fr.cloud.gov/app/dashboards#/view/App-Overview?_g=(filters%3A!()%2CrefreshInterval%3A(pause%3A!t%2Cvalue%3A0)%2Ctime%3A(from%3Anow-2w%2Cto%3Anow)))
 
 ## check cloud.gov users
 Check or via [dashboard](https://dashboard.fr.cloud.gov/#/org/682385ac-2b1e-44d1-a0d3-7c79a4dd7fcd) scroll to the users section. Users need to be out of all spaces before you can use the dashboard tool to remove them as org users.

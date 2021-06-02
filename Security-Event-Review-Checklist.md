@@ -40,7 +40,7 @@ In Kibana do searches like:
 [CMS accounts created or edited in the past 14 days](https://logs.fr.cloud.gov/goto/1c4561e761da49f27edfb2510d65540a)
 
 ## check cloud.gov users
-Check or via [dashboard](https://dashboard.fr.cloud.gov/#/org/682385ac-2b1e-44d1-a0d3-7c79a4dd7fcd) scroll to the users section. Users need to be out of all spaces before you can use the dashboard tool to remove them as org users.
+Check or via [dashboard](https://dashboard.fr.cloud.gov/#/org/682385ac-2b1e-44d1-a0d3-7c79a4dd7fcd) click on our organization name and select the users section. Users need to be out of all spaces before you can use the dashboard tool to remove them as org users.
 
 Note that deployer accounts have long, random strings for their names.
 

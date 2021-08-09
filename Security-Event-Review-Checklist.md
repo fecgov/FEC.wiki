@@ -43,20 +43,3 @@ In Kibana do searches like:
 Check or via [dashboard](https://dashboard.fr.cloud.gov/#/org/682385ac-2b1e-44d1-a0d3-7c79a4dd7fcd) click on our organization name and select the users section. Users need to be out of all spaces before you can use the dashboard tool to remove them as org users.
 
 Note that deployer accounts have long, random strings for their names.
-
-## Offboarding
-When you are offboarding someone who has left the team, first let them know. Be sure to thank them for their contributions and offer to reactivate access if they need it in the future. Create an issue in the fec-accounts repo to track their offboarding. On the ticket, use the checklist below to track if they have the following accounts, and remove them:
-- [ ] GitHub groups
-- [ ] Wagtail
-- [ ] cloud.gov
-- [ ] Amazon Aurora RDS dashboard log in
-- [ ] Amazon Aurora RDS database credentials
-- [ ] Any IP addresses 
-- [ ] api.data.gov admin
-- [ ] Slack (only retain #alumni)
-- [ ] Pingdom
-- [ ] Statuspage.io
-- [ ] Snyk
-- [ ] Google drive
-- [ ] search.gov
-- [ ] MS Teams (put in the FSA request)

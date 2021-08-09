@@ -49,8 +49,14 @@ When you are offboarding someone who has left the team, first let them know. Be 
 - [ ] GitHub groups
 - [ ] Wagtail
 - [ ] cloud.gov
-- [ ] RDS log in
-- [ ] Amazon
-- [ ] New Relic
+- [ ] Amazon Aurora RDS dashboard log in
+- [ ] Amazon Aurora RDS database credentials
+- [ ] Any IP addresses 
 - [ ] api.data.gov admin
-- [ ] Move user to fecgov Slack #Alumni channel
+- [ ] Slack (only retain #alumni)
+- [ ] Pingdom
+- [ ] Statuspage.io
+- [ ] Snyk
+- [ ] Google drive
+- [ ] search.gov
+- [ ] MS Teams (put in the FSA request)

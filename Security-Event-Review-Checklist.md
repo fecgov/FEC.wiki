@@ -36,7 +36,7 @@ If you haven't done so yet, you can also sign up for a free open-source account 
 Compare account creation to [account approvals](https://github.com/fecgov/fec-accounts/issues?utf8=%E2%9C%93&q=is%3Aissue%20)
 
 Look for account creations and other security events
-In Kibana do searches like: 
+in Kibana search for `User change`: 
 
 [CMS accounts created or edited in the past 14 days](https://logs.fr.cloud.gov/goto/1c4561e761da49f27edfb2510d65540a)
 

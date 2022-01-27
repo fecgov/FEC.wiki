@@ -5,7 +5,7 @@ The development team will have a rotation of log duty. Scheduling people for the
 Checklist:
 1. If reviewing during week 2 of a sprint, create github issues for next sprint and tag them with the proper milestone. 
 2. Review [Snyk](https://github.com/fecgov/FEC/wiki/Security-Event-Review-Checklist#vulnerabilities) for all repositories and:
-* Open a ticket for all alerts, including a due date (30 days for high, 60 days for medium, and 90 days for low). 
+* Open a ticket for all alerts, including a due date (15 days for critical, 30 days for high, 60 days for medium, and 90 days for low). 
 Example title: `[Snyk: Med] Open Redirect (Due 10/8/18)`
 * Make sure open alerts are tagged with a milestone/sprint that is scheduled to be deployed **before** the due date. 
 * Notify PM's in #product-management channel in Slack if open alerts are getting close to their deadline

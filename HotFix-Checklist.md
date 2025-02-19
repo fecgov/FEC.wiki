@@ -12,7 +12,7 @@ The following steps use git flow to merge all the code into develop and master b
  - [ ] Run `git flow hotfix finish [hotfix name]`
 
 Once the merges are in order, make sure you are on the develop branch 
- - [ ] Run `git push origin develop--follow-tags`
+ - [ ] Run `git push origin develop --follow-tags`
  - [ ] Confirm that the apps are up and running successfully on the dev sites.
  - [ ] Test the site in the develop environment 
 

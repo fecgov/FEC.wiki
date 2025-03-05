@@ -36,7 +36,7 @@ Look for account creations and other security events
 in Kibana. Search for `User change` event in the logs. 
 
 For example: 
-[CMS accounts created or edited in the past 14 days](https://logs.fr.cloud.gov/goto/1c4561e761da49f27edfb2510d65540a)
+[CMS accounts created or edited in the past 14 days](https://logs.fr.cloud.gov/goto/8417b02de388caa962aad4952722ae31?security_tenant=fec-beta-fec)
 
 ## check cloud.gov users
 Check or via [dashboard](https://dashboard.fr.cloud.gov/#/org/682385ac-2b1e-44d1-a0d3-7c79a4dd7fcd) click on our organization name and select the users section. Users need to be out of all spaces before you can use the dashboard tool to remove them as org users.

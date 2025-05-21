@@ -23,7 +23,9 @@ Example title: `[Snyk: Med] Open Redirect (Due 10/8/18)`
 ## Vulnerabilities
 SNYK DASHBOARD: https://snyk.io/org/fecgov/projects
 - FEC-CMS: [package.json](https://snyk.io/org/fecgov/project/2a97cddb-4b62-4d54-b18f-3b85d55a5e10/) and [requirements.txt](https://snyk.io/org/fecgov/project/ff0dca01-794e-4c1c-bf1f-0c0f8932fadd/)
-- OPENFEC [package.json](https://snyk.io/org/fecgov/project/d0baf872-87d8-4d68-80a5-cb52a6d0f57b), [requirements.txt](https://snyk.io/org/fecgov/project/a95ea997-b012-4b3b-a026-2fdbe6ac0398), and [flyway](https://snyk.io/org/fecgov/project/e6c155e9-f0ac-4a49-98fa-83c24f5b74b3)
+- OPENFEC [package.json](https://snyk.io/org/fecgov/project/d0baf872-87d8-4d68-80a5-cb52a6d0f57b), [requirements.txt](https://snyk.io/org/fecgov/project/a95ea997-b012-4b3b-a026-2fdbe6ac0398), 
+[requirements_dev.txt](https://app.snyk.io/org/fecgov/project/2a83db7a-d65a-4acc-81f4-5e553aaf20f0)
+and [flyway](https://snyk.io/org/fecgov/project/e6c155e9-f0ac-4a49-98fa-83c24f5b74b3)
 - FEC-EREGS repo is archived on May 22, 2024 and is this project is deleted from snyk dashboard as well. Forked fecgov repos, parser, site and core are also archived. 
 - FEC-PATTERN-LIBRARY [package.json](https://snyk.io/org/fecgov/project/0e33b068-0c21-4956-8f86-a63eec4b306e)
 
